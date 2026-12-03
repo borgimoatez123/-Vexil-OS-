@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Id": "com.vexil.desktop",
+        "Name": "Vexil OS",
+        "Description": "Minimal desktop system monitor",
+        "Version": "0.1.0",
+        "Category": "System Information",
+        "License": "MIT"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
